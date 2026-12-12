@@ -1,0 +1,2 @@
+# 2026_DentateGyrusDevelopment
+Analysis and figure generating code and notebooks associated with the 2026 biorxiv preprint, "Spatial and Molecular Progression of Neural Progenitor Cells in the Developing Human Dentate Gyrus"
